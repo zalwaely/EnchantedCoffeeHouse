@@ -1129,7 +1129,7 @@ elif page == "Menu":
 
         with pastry1:
             st.image(
-                "menu_images/Chocolate Croissant Café Delight-2.png",
+                "menu_images/Chocolate Croissant Cafe Delight-2.png",
                 width=250
              )
             st.markdown("**Chocolate Croissant**")
